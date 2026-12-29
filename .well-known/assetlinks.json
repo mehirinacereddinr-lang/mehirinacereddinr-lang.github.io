@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mehirinacereddinr_lang.twa",
+    "sha256_cert_fingerprints": ["91:AF:BE:22:7D:EE:9E:E5:FB:83:B6:8B:17:9E:17:2D:66:0B:1A:0E:49:D0:77:72:7F:C1:7D:D7:28:86:FF:6F"]
+  }
+}]
